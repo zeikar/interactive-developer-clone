@@ -12,21 +12,21 @@ Interactive Developer (Jongmin Kim in korean) is an international award-winning 
 
 # Live Demo
 
-- [Ball Collisions and Bouncing with JavaScript](https://zeikar.github.io/interactive-developer-clone/ball/)
-- [Moving Gradient with JavaScript](https://zeikar.github.io/interactive-developer-clone/gradient/)
-- [Rotating polygons in HTML5 canvas with JavaScript](https://zeikar.github.io/interactive-developer-clone/polygons/)
-- [Get pixel color and create a ripple effect with JavaScript](https://zeikar.github.io/interactive-developer-clone/ripple/)
-- [Sheep](https://zeikar.github.io/interactive-developer-clone/sheep/)
-- [Pluck strings effect with JavaScript](https://zeikar.github.io/interactive-developer-clone/strings/)
-- [Swing effect with JavaScript](https://zeikar.github.io/interactive-developer-clone/swing/)
-- [Kinetic Typography #1](https://zeikar.github.io/interactive-developer-clone/typography-1/)
-- [Kinetic Typography #2](https://zeikar.github.io/interactive-developer-clone/typography-2/)
-- [Kinetic Typography #3](https://zeikar.github.io/interactive-developer-clone/typography-3/)
-- [Kinetic Typography #4](https://zeikar.github.io/interactive-developer-clone/typography-4/)
-- [Kinetic Typography #5](https://zeikar.github.io/interactive-developer-clone/typography-5/)
-- [Kinetic Typography #6](https://zeikar.github.io/interactive-developer-clone/typography-6/)
-- [Kinetic Typography #7](https://zeikar.github.io/interactive-developer-clone/typography-7/)
-- [Moving wave with JavaScript](https://zeikar.github.io/interactive-developer-clone/wave/)
+- [Ball Collisions and Bouncing with JavaScript](https://zeikar.dev/interactive-developer-clone/ball/)
+- [Moving Gradient with JavaScript](https://zeikar.dev/interactive-developer-clone/gradient/)
+- [Rotating polygons in HTML5 canvas with JavaScript](https://zeikar.dev/interactive-developer-clone/polygons/)
+- [Get pixel color and create a ripple effect with JavaScript](https://zeikar.dev/interactive-developer-clone/ripple/)
+- [Sheep](https://zeikar.dev/interactive-developer-clone/sheep/)
+- [Pluck strings effect with JavaScript](https://zeikar.dev/interactive-developer-clone/strings/)
+- [Swing effect with JavaScript](https://zeikar.dev/interactive-developer-clone/swing/)
+- [Kinetic Typography #1](https://zeikar.dev/interactive-developer-clone/typography-1/)
+- [Kinetic Typography #2](https://zeikar.dev/interactive-developer-clone/typography-2/)
+- [Kinetic Typography #3](https://zeikar.dev/interactive-developer-clone/typography-3/)
+- [Kinetic Typography #4](https://zeikar.dev/interactive-developer-clone/typography-4/)
+- [Kinetic Typography #5](https://zeikar.dev/interactive-developer-clone/typography-5/)
+- [Kinetic Typography #6](https://zeikar.dev/interactive-developer-clone/typography-6/)
+- [Kinetic Typography #7](https://zeikar.dev/interactive-developer-clone/typography-7/)
+- [Moving wave with JavaScript](https://zeikar.dev/interactive-developer-clone/wave/)
 
 # Github
 

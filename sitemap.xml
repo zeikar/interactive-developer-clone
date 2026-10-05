@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Served at https://zeikar.dev/interactive-developer-clone/sitemap.xml, and listed from the
+  account's root robots.txt and sitemap index in the zeikar.github.io repo.
+  <loc> only, matching the other sub-sites; no robots.txt here, since crawlers
+  only read robots.txt at the host root.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/ball/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/gradient/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/polygons/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/ripple/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/sheep/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/strings/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/swing/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/typography-1/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/typography-2/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/typography-3/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/typography-4/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/typography-5/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/typography-6/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/typography-7/</loc>
+  </url>
+  <url>
+    <loc>https://zeikar.dev/interactive-developer-clone/wave/</loc>
+  </url>
+</urlset>

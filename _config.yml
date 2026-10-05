@@ -1,0 +1,5 @@
+# Served at https://zeikar.dev/interactive-developer-clone/ through the zeikar.github.io custom domain.
+# Without an explicit url, the canonical link points at zeikar.github.io,
+# which only redirects back here.
+url: https://zeikar.dev
+baseurl: /interactive-developer-clone
