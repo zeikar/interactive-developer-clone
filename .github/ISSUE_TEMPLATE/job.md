@@ -11,6 +11,6 @@ assignees: ''
 
 
 # Live Demo
-https://zeikar.github.io/interactive-developer-clone/ < path here >
+https://zeikar.dev/interactive-developer-clone/ < path here >
 
 # Screenshots

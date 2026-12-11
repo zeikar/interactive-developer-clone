@@ -21,7 +21,7 @@ export class Visual {
   }
 
   show(stageWidth, stageHeight) {
-    const str = this.textArr[Math.round(Math.random() * this.textArr.length)];
+    const str = this.textArr[Math.floor(Math.random() * this.textArr.length)];
     this.pos = this.text.setText(str, 26, stageWidth, stageHeight);
 
     this.particles = [];

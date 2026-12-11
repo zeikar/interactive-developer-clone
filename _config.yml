@@ -3,3 +3,6 @@
 # which only redirects back here.
 url: https://zeikar.dev
 baseurl: /interactive-developer-clone
+title: Interactive Developer Clone
+tagline: Creative-coding tutorials, rebuilt
+description: Fifteen creative-coding demos in Canvas and PIXI.js, rebuilt from Interactive Developer's YouTube tutorials, from moving waves to kinetic typography.
